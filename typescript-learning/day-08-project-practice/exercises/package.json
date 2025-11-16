@@ -1,0 +1,18 @@
+{
+  "name": "day08-exercises",
+  "version": "1.0.0",
+  "description": "第8天 TypeScript 实战练习",
+  "scripts": {
+    "ex1": "ts-node 01-ip-validator.ts",
+    "ex2": "ts-node 02-flow-filter.ts",
+    "ex3": "ts-node 03-event-bus.ts",
+    "ex4": "ts-node 04-storage-manager.ts",
+    "ex5": "ts-node 05-api-client.ts",
+    "ex6": "ts-node 06-state-manager.ts",
+    "all": "./run-all.sh",
+    "test": "echo 'Running all exercises...' && npm run ex1 && npm run ex2 && npm run ex3 && npm run ex4 && npm run ex5 && npm run ex6"
+  },
+  "keywords": ["typescript", "exercises", "learning"],
+  "author": "",
+  "license": "MIT"
+}
